@@ -1,0 +1,8 @@
+*
+!.gitignore
+!posters/
+!posters/dummy/
+!posters/dummy/**
+!dokumen/
+!dokumen/dummy/
+!dokumen/dummy/**
